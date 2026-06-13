@@ -15,9 +15,6 @@ const CommunityGuidelinesPage = () => (
         care seekers, providers, and the people they serve.
       </p>
     }
-    contact={
-      <p>Support: support@tendaly.com</p>
-    }
   >
     {/* 1 */}
     <PolicySection number={1} title="Respectful Conduct">

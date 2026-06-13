@@ -21,12 +21,6 @@ const PrivacyPolicyPage = () => (
         <p className="font-bold text-[#0b5aad]">We do not sell your personal information. Ever.</p>
       </>
     }
-    contact={
-      <>
-        <p>Privacy: privacy@tendaly.com · Legal: legal@tendaly.com</p>
-        <p>Tendaly, Inc. 8 The Green, Suite 200 · Dover, Delaware 19901</p>
-      </>
-    }
   >
     {/* 1 */}
     <PolicySection number={1} title="What We Collect">
@@ -247,7 +241,7 @@ const PrivacyPolicyPage = () => (
         ·{' '}
         <a href="mailto:legal@tendaly.com" className="text-[#0099ff] hover:underline">legal@tendaly.com</a>
         <br />
-        Tendaly, Inc. · 8 The Green, Suite 200 · Dover, Delaware 19901
+        Tendaly, Inc. 8 The Green, Suite 200 Dover, Delaware 19901
       </p>
     </PolicySection>
   </PolicyPageLayout>

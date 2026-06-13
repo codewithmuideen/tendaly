@@ -16,11 +16,6 @@ const TrustSafetyPage = () => (
         monitoring, and enforcement.
       </p>
     }
-    contact={
-      <>
-        <p>Support: support@tendaly.com · Legal: legal@tendaly.com</p>
-      </>
-    }
   >
     {/* 1 */}
     <PolicySection number={1} title="Our Role as a Marketplace">

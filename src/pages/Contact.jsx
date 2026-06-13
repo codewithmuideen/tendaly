@@ -32,7 +32,7 @@ const Contact = () => {
     {
       icon: HiOutlineLocationMarker,
       title: 'Visit Us',
-      details: 'Tendaly, Inc. 8 The Green, Suite 200 · Dover, Delaware 19901',
+      details: 'Tendaly, Inc. 8 The Green, Suite 200 Dover, Delaware 19901',
     },
   ];
 

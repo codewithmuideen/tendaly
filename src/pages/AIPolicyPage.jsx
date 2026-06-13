@@ -22,13 +22,6 @@ const AIPolicyPage = () => (
         </p>
       </>
     }
-    contact={
-      <>
-        <p>AI &amp; data questions: privacy@tendaly.com</p>
-        <p>Account review appeals: support@tendaly.com</p>
-        <p>Tendaly, Inc. 8 The Green, Suite 200 · Dover, Delaware 19901</p>
-      </>
-    }
   >
     {/* 1 */}
     <PolicySection number={1} title="How Tendaly Uses AI">
@@ -207,7 +200,7 @@ const AIPolicyPage = () => (
         Account review appeals:{' '}
         <a href="mailto:support@tendaly.com" className="text-[#0099ff] hover:underline">support@tendaly.com</a>
         <br />
-        Tendaly, Inc. · 8 The Green, Suite 200 · Dover, Delaware 19901
+        Tendaly, Inc. 8 The Green, Suite 200 Dover, Delaware 19901
       </p>
     </PolicySection>
   </PolicyPageLayout>

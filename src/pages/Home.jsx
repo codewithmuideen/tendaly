@@ -23,7 +23,7 @@ const Home = () => (
     <Features />
     <TestimonialSlider />
     {/* <WhyTendaly /> */}
-    <MeetTheFounder />
+    {/* <MeetTheFounder /> */}
     <FaqSection />
   </>
 );

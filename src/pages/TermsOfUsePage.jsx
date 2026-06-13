@@ -22,12 +22,6 @@ const TermsOfUsePage = () => (
         <p className="font-semibold text-[#0b5aad]">By using the Platform, you agree to these Terms.</p>
       </>
     }
-    contact={
-      <>
-        <p>Tendaly, Inc. · 8 The Green, Suite 200 · Dover, Delaware 19901</p>
-        <p>Support: support@tendaly.com · Privacy: privacy@tendaly.com · Legal: legal@tendaly.com</p>
-      </>
-    }
   >
     {/* 1 */}
     <PolicySection number={1} title="About Tendaly">
@@ -242,7 +236,7 @@ const TermsOfUsePage = () => (
     {/* 20 */}
     <PolicySection number={20} title="Contact">
       <p>
-        Tendaly, Inc. · 8 The Green, Suite 200 · Dover, Delaware 19901
+        Tendaly, Inc. 8 The Green, Suite 200 Dover, Delaware 19901
         <br />
         <a href="mailto:support@tendaly.com" className="text-[#0099ff] hover:underline">support@tendaly.com</a>{' '}
         ·{' '}
